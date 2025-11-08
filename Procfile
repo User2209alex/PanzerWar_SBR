@@ -1,0 +1,1 @@
+web: python PanzerWar_SBR_app_minimal_list_fixed.py
